@@ -282,4 +282,4 @@ When `DEBUG=False`, Django refuses to start if `SECRET_KEY` is missing, and Whit
 ## Demo & Live Links
 
 - **Live API URL:** https://vehicle-system-api-dmjp.onrender.com/
-- **Screen Recording (2–5 min):** 
+- **Screen Recording (2–5 min):** https://drive.google.com/file/d/1H16mCILxwCHon7b_gMZjN0znga1fe8Rz/view?usp=drive_link
