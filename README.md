@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Vehicle Inventory & Booking REST API
 
 A Django REST Framework backend for managing a vehicle fleet and handling customer bookings with date validation, overlap protection, automatic pricing, and atomic availability updates.
@@ -284,6 +283,3 @@ When `DEBUG=False`, Django refuses to start if `SECRET_KEY` is missing, and Whit
 
 - **Live API URL:** _Add after deploying to Render_
 - **Screen Recording (2–5 min):** _Add YouTube / Google Drive link here_
-=======
-# vehicle_system
->>>>>>> origin/main
